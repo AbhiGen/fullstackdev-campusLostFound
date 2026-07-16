@@ -1,0 +1,6 @@
+# Git Ignore configuration
+scratch/
+.antigravityignore
+*.log
+.agents/
+.gemini/
