@@ -82,7 +82,6 @@ if ($result_returned) {
                     <li class="sidebar-header">Management</li>
                     <li><a href="add_item.php" class="sidebar-link"><i class="fa-solid fa-plus"></i> Add Found Item</a></li>
                     <li><a href="edit_item.php" class="sidebar-link"><i class="fa-solid fa-list-check"></i> Manage Items</a></li>
-                    <li><a href="#" class="sidebar-link" onclick="alert('Module pending');"><i class="fa-solid fa-file-contract"></i> View Lost Reports</a></li>
                     <li><a href="found_items.php" class="sidebar-link"><i class="fa-solid fa-eye"></i> View Found Items</a></li>
                 </ul>
             </nav>
@@ -160,15 +159,6 @@ if ($result_returned) {
                         <h3 class="card-title">Add Found Item</h3>
                         <p class="card-text">Upload images and describe items recovered on campus grounds.</p>
                         <span class="btn btn-primary" style="width: 100%;"><i class="fa-solid fa-plus"></i> Add Item</span>
-                    </a>
-                </div>
-
-                <div class="card">
-                    <a href="#" class="card-link-wrapper" onclick="alert('View Lost Reports module pending.');">
-                        <div class="card-icon" style="color: #6366f1; background-color: rgba(99, 102, 241, 0.08);"><i class="fa-solid fa-file-contract"></i></div>
-                        <h3 class="card-title">View Lost Reports</h3>
-                        <p class="card-text">Check the detailed reports submitted by students who lost their property.</p>
-                        <span class="btn btn-outline" style="width: 100%;"><i class="fa-solid fa-file-lines"></i> View Reports</span>
                     </a>
                 </div>
 

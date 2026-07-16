@@ -86,6 +86,8 @@ The dashboard represents the core workspace for authenticated student actions:
 - **Dynamic Welcome Banner**: Grabs the user's name directly from session storage and renders it inside `<h1>` using `htmlspecialchars()` to prevent Cross-Site Scripting (XSS) attacks.
 - **4-Card Grid Layout**: Renders clean, hoverable card links directing students to Report a Lost Item, Browse Found Items, check Profile parameters, or Logout.
 
+
+
 ---
 
 ## 7. `logout.php` (Session Termination)

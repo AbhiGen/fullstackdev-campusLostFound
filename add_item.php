@@ -12,6 +12,7 @@ if (!isset($_SESSION["admin_loggedin"]) || $_SESSION["admin_loggedin"] !== true)
     exit();
 }
 
+
 // Initialize notification variables
 $error_message = "";
 $success_message = "";

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Campus Lost & Found Portal</title>
+    <title>Amrita Lost and Found Portal</title>
     
     <!-- Import Font Awesome Icons CDN -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -17,14 +17,13 @@
     <header class="navbar">
         <div class="nav-container">
             <a href="index.php" class="nav-logo">
-                <i class="fa-solid fa-magnifying-glass"></i> Campus Lost & Found Portal
+                <img src="images/amrita_logo.png" alt="Amrita Vishwa Vidyapeetham Logo" style="height: 40px; margin-right: 10px; vertical-align: middle;"> Amrita Lost and Found Portal
             </a>
             <nav>
                 <ul class="nav-links">
                     <li><a href="index.php" class="nav-link"><i class="fa-solid fa-house"></i> Home</a></li>
-                    <li><a href="found_items.php" class="nav-link"><i class="fa-solid fa-list"></i> Found Items</a></li>
                     <li><a href="login.php" class="nav-link"><i class="fa-solid fa-graduation-cap"></i> Student Login</a></li>
-                    <li><a href="admin_login.php" class="nav-link"><i class="fa-solid fa-lock"></i> Admin</a></li>
+                    <li><a href="admin_login.php" class="nav-link"><i class="fa-solid fa-lock"></i> Admin Login</a></li>
                 </ul>
             </nav>
         </div>
@@ -34,7 +33,7 @@
     <section class="hero">
         <div class="hero-container fade-in">
             <!-- Badge highlighting context -->
-            <span class="hero-badge">Campus Lost Property Management System</span>
+            <span class="hero-badge">Amrita Lost and Found Portal</span>
             
             <!-- Principal heading of the system -->
             <h1 class="hero-title">Lost something?<br>We help you find it.</h1>
@@ -106,7 +105,7 @@
     <!-- 4. Footer Section -->
     <footer class="footer">
         <div class="footer-container">
-            <span class="footer-logo"><i class="fa-solid fa-magnifying-glass"></i> Campus Lost Property Management System</span>
+            <span class="footer-logo"><i class="fa-solid fa-magnifying-glass"></i> Amrita Lost and Found Portal</span>
             
             <!-- Footer links -->
             <ul class="footer-nav">
@@ -118,7 +117,7 @@
             
             <!-- Copyright information -->
             <div class="footer-copyright">
-                &copy; 2026 Campus Lost Property Management System. All rights reserved.
+                &copy; 2026 Amrita Lost and Found Portal. All rights reserved.
             </div>
         </div>
     </footer>
