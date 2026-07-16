@@ -17,7 +17,7 @@
     <header class="navbar">
         <div class="nav-container">
             <a href="index.php" class="nav-logo">
-                <img src="images/amrita_logo.png" alt="Amrita Vishwa Vidyapeetham Logo" style="height: 40px; margin-right: 10px; vertical-align: middle;"> Amrita Lost and Found Portal
+                <img src="https://dt19wmacpi047.cloudfront.net/wp-content/uploads/2023/07/Amrita-Vishwa-Vidyapeetham-Logo.png" alt="Amrita Vishwa Vidyapeetham Logo" style="height: 40px; margin-right: 10px; vertical-align: middle;"> Amrita Lost and Found Portal
             </a>
             <nav>
                 <ul class="nav-links">
